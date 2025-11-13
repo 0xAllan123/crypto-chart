@@ -1,4 +1,4 @@
-# bun-react-tailwind-shadcn-template
+# crypto-chart
 
 To install dependencies:
 
